@@ -1,0 +1,26 @@
+# 微信语音收款提醒 - 依赖列表
+# Python 3.8+ 推荐
+
+# 核心依赖
+pyttsx3>=2.90              # 语音播报引擎
+pyperclip>=1.8.2           # 剪贴板操作
+
+# Windows UI自动化
+pywinauto>=0.6.8           # Windows UI自动化
+pyautogui>=0.9.53          # 屏幕操作
+
+# GUI (可选，用于设置界面)
+PyQt5>=5.15.0              # GUI框架
+PyQt5-Qt5>=5.15.0
+PyQt5-sip>=12.8.0
+
+# 系统托盘
+pystray>=0.19.4            # 系统托盘图标
+Pillow>=8.0.0              # 图像处理
+
+# 打包工具
+pyinstaller>=5.0           # 打包exe
+
+# 开发依赖 (可选)
+pytest>=6.0.0              # 测试框架
+black>=21.0                # 代码格式化
